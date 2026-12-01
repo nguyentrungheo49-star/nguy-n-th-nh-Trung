@@ -1,0 +1,6 @@
+{
+  "name": "An Tâm Gia Đình",
+  "description": "Ứng dụng chăm sóc sức khỏe và quản lý đặt mua thực phẩm bảo vệ sức khỏe cho gia đình tối ưu trên điện thoại với trò chuyện thời gian thực và tư vấn AI.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
