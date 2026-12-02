@@ -212,7 +212,7 @@ async function startServer(): Promise<void> {
   const app = express();
   app.use(express.json({ limit: '1mb' }));
 
-  // Serve generated medicine images cleanly in both dev and prod
+  // Serve generated product images cleanly in both dev and prod
   app.use('/images', express.static(path.resolve(ROOT_DIR, 'public/images')));
 
   // --- AUTH ROUTES ---
