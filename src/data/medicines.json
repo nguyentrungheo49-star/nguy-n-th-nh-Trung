@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sp-01",
+    "name": "Omega-3 Hỗ Trợ Tim Mạch (Lọ 60 viên)",
+    "brand": "Blackmores",
+    "origin": "Úc",
+    "ingredients": "Dầu cá tự nhiên 1000mg (chứa Omega-3 marine triglycerides 300mg gồm EPA 180mg và DHA 120mg), không mùi tanh.",
+    "price": 245000,
+    "image": "/images/sp-01.jpg",
+    "uses": "Bổ sung EPA và DHA giúp hỗ trợ sức khỏe tim mạch, tuần hoàn máu, trí não và thị lực cho người lớn tuổi.",
+    "usage": "Uống 1 đến 2 viên mỗi ngày ngay sau bữa ăn chính cùng một cốc nước ấm.",
+    "warning": "Thực phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Người đang dùng thuốc chống đông máu hoặc sắp phẫu thuật nên hỏi ý kiến bác sĩ trước khi dùng.",
+    "pharmacyName": "Nhà thuốc Long Châu",
+    "pharmacyUrl": "https://nhathuoclongchau.com.vn/thuc-pham-chuc-nang/vien-uong-omega-3-blackmores-60-vien.html"
+  },
+  {
+    "id": "sp-02",
+    "name": "Glucosamine Bổ Khớp & Sụn (Lọ 60 viên)",
+    "brand": "Blackmores",
+    "origin": "Úc",
+    "ingredients": "Glucosamine Sulfate Sodium Chloride 1500mg, bổ sung khoáng chất hỗ trợ dịch khớp và nuôi dưỡng mô sụn.",
+    "price": 310000,
+    "image": "/images/sp-02.jpg",
+    "uses": "Hỗ trợ nuôi dưỡng sụn khớp, tăng tiết dịch khớp, giúp khớp vận động linh hoạt và giảm cảm giác khô cứng, mỏi khớp ở người cao tuổi.",
+    "usage": "Uống 1 viên mỗi ngày sau bữa ăn sáng hoặc ăn trưa, nên dùng đều đặn để đạt hiệu quả hỗ trợ tốt.",
+    "warning": "Thực phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Không dùng cho người dị ứng với hải sản có vỏ (tôm, cua). Người tiểu đường nên theo dõi đường huyết khi sử dụng.",
+    "pharmacyName": "Nhà thuốc Long Châu",
+    "pharmacyUrl": "https://nhathuoclongchau.com.vn/thuc-pham-chuc-nang/glucosamine-sulfate-1500mg-blackmores-60-vien.html"
+  },
+  {
+    "id": "sp-03",
+    "name": "Sữa Dinh Dưỡng Cho Người Lớn Tuổi (Lon 400g)",
+    "brand": "Ensure Gold (Abbott)",
+    "origin": "Singapore",
+    "ingredients": "HMB, đạm chất lượng cao, Canxi, Vitamin D, 28 vitamin và khoáng chất thiết yếu cùng chất xơ hòa tan FOS, không chứa lactose.",
+    "price": 385000,
+    "image": "/images/sp-03.jpg",
+    "uses": "Cung cấp dinh dưỡng đầy đủ và cân đối, hỗ trợ tăng cường sức khỏe cơ xương, bồi bổ thể lực cho người cao tuổi ăn uống kém hoặc cần phục hồi sức khỏe.",
+    "usage": "Pha 6 muỗng gạt ngang với 185ml nước chín ấm (không dùng nước sôi), khuấy đều đến khi tan hết. Uống 1 đến 2 ly mỗi ngày.",
+    "warning": "Thực phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Bảo quản lon nơi khô ráo, đậy kín nắp và dùng hết trong vòng 3 tuần sau khi mở lon.",
+    "pharmacyName": "Pharmacity",
+    "pharmacyUrl": "https://www.pharmacity.vn/sua-bot-ensure-gold-huong-vani-lon-400g.html"
+  },
+  {
+    "id": "sp-04",
+    "name": "Viên Uống Bổ Mắt Lutein & Vitamin A (Lọ 60 viên)",
+    "brand": "Ocuvite (Bausch + Lomb)",
+    "origin": "Mỹ",
+    "ingredients": "Lutein 10mg, Zeaxanthin 2mg, Vitamin A 1000mcg, Vitamin C, Vitamin E, Kẽm và Đồng hỗ trợ bảo vệ điểm vàng.",
+    "price": 195000,
+    "image": "/images/sp-04.jpg",
+    "uses": "Bổ sung Lutein, Zeaxanthin và Vitamin A giúp hỗ trợ bảo vệ điểm vàng, giảm mỏi mắt, khô mắt và hỗ trợ thị lực cho người lớn tuổi.",
+    "usage": "Uống 1 viên mỗi ngày sau bữa ăn sáng hoặc trưa cùng nước lọc.",
+    "warning": "Thực phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Không tự ý dùng quá liều khuyến nghị hàng ngày và tránh dùng chung nhiều sản phẩm bổ sung Vitamin A liều cao cùng lúc.",
+    "pharmacyName": "Pharmacity",
+    "pharmacyUrl": "https://www.pharmacity.vn/vien-uong-bo-mat-lutein-va-vitamin-a-60-vien.html"
+  },
+  {
+    "id": "sp-05",
+    "name": "Vitamin C 500mg Tăng Sức Đề Kháng (Lọ 60 viên)",
+    "brand": "DHC",
+    "origin": "Nhật Bản",
+    "ingredients": "Vitamin C 500mg, Vitamin B2 2mg giúp tăng cường sức đề kháng và chống oxy hóa.",
+    "price": 125000,
+    "image": "/images/sp-05.jpg",
+    "uses": "Bổ sung Vitamin C và Vitamin B2 giúp hỗ trợ tăng cường sức đề kháng, giảm mệt mỏi và bảo vệ thành mạch cho người cao tuổi.",
+    "usage": "Uống 1 viên mỗi ngày vào buổi sáng sau bữa ăn, nên uống kèm nhiều nước lọc và tránh uống sát giờ đi ngủ.",
+    "warning": "Thực phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Người có tiền sử sỏi thận hoặc đau dạ dày nên hỏi ý kiến bác sĩ trước khi dùng thường xuyên.",
+    "pharmacyName": "Nhà thuốc Long Châu",
+    "pharmacyUrl": "https://nhathuoclongchau.com.vn/thuc-pham-chuc-nang/vien-uong-bo-sung-vitamin-c-dhc-60-vien.html"
+  }
+]
